@@ -1,0 +1,17 @@
+# Ignore the datasets folder (as previously planned)
+datasets/
+
+# Ignore all model files
+*.h5
+*.pth
+*.pkl
+
+# Ignore all log directories and event files
+logs/
+events.out.tfevents.*
+
+# Ignore specific timestamped model run directories (if they contain large files)
+Models/*/
+
+# Ignore Python cache
+__pycache__/
